@@ -4,14 +4,6 @@ Aplikasi desktop *Mini ERP* berbasis **Java Swing**, **Hibernate ORM**, **MySQL*
 
 ---
 
-## Identitas Pengembang
-* **Nama:** Joshua Natanael Imanuel
-* **NPM:** 50423663
-* **Program Studi:** Informatika — Universitas Gunadarma
-* **Mata Kuliah:** Rekayasa Perangkat Lunak 2 (RPL 2)
-
----
-
 ## Fitur Utama
 
 1. **Autentikasi & Pembagian Hak Akses (`LoginForm`)**
